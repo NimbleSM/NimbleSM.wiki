@@ -71,8 +71,7 @@ fi
 ```
 
 ## NimbleSM
-Seems better to compile with mpic++ (g++ wrapper) even if MPI is disabled.
-The file `./src/CMakeList.txt` is incorrect, and needs to be updated (line 123 references to Trilinos (and MPI for nonshall be removed)
+NB: Seems better to compile with mpic++ (g++ wrapper) even if MPI is disabled.
 
 ```shell
 NimbleSM_install.sh
