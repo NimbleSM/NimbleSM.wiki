@@ -1,3 +1,7 @@
+**The following instructions were tested with Ubuntu 20.04**
+
+***
+
 # Prerequisites
 ## Python
 python3 should be the default python version (for exodus)
@@ -36,6 +40,7 @@ sudo apt install git cmake libboost-all-dev libx11-dev
 
 # Software
 **The following install scripts can be found in [this archive](files/install.zip)**
+The file set_environment.sh contains variables that will affect compilation options, such as building with MPI support, Trilinos, Kokkos, ArborX, location of libraries, etc...
 
 ## mpi
 
@@ -81,4 +86,5 @@ NimbleSM_install.sh
 
 ## Paraview
 http://www.paraview.org/download
+
 No installation. Untar the file and run the executable files. Requires python3.
