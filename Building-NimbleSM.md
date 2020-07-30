@@ -35,6 +35,8 @@ sudo apt install git cmake libboost-all-dev libx11-dev
 ```
 
 # Software
+**The following install scripts can be found in [this archive](files/install.zip)**
+
 ## mpi
 
 ```shell
