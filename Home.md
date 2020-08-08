@@ -1,4 +1,7 @@
-Welcome to the NimbleSM wiki!
+**Welcome to the NimbleSM wiki!**
+
+Current validation tests:
+* [Available Tests, current status](Available-tests)
 
 Building instructions:
 * [Linux (Ubuntu)](Building-for-Linux-(Ubuntu))
